@@ -7,6 +7,10 @@ Users can enter a sentence and receive the dominant emotion along with confidenc
 
 ## ✨ Features
 
+## 📸 Application Preview
+
+![EmotiSense Demo](static/image/emotisense-demo.png)
+
 - AI-powered emotion detection
 - Detects seven emotions:
   - Joy
